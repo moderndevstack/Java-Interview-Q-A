@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Approach 1: Brute Force (Sort Descending)
+ * Approach 1: Brute Force (Sort Descending) |        O(N log N)       |        O(N)
  */
 public class FourthLargestSorting {
     public static Optional<Integer> findFourthLargest(List<Integer> numbers) {
@@ -24,6 +24,10 @@ public class FourthLargestSorting {
         // The 4th largest element sits at index 3 (0-based indexing)
         return Optional.of(sortedList.get(3));
     }
+
+
+
+
 
 
 
