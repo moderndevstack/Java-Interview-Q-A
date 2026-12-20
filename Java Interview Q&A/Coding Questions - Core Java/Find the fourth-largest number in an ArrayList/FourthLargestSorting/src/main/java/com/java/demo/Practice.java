@@ -3,10 +3,32 @@ package com.java.demo;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
+/// # Find the fourth-largest number in an ArrayList
+///
+/// Given an `ArrayList<Integer>`, find and return the
+/// **fourth-largest number** in the list.
+///
+/// **Interview tip:** Always clarify with the interviewer
+/// whether duplicate values count separately or whether
+/// the requirement is to find the fourth **distinct**
+/// largest number.
+///
+/// ## Examples & Edge Cases
+///
+/// | Input ArrayList<Integer> | Sorted (Descending) | Expected Output | Notes |
+/// |---|---|---|---|
+/// | `[10, 4, 3, 50, 23, 90]` | `[90, 50, 23, 10, 4, 3]` | `Optional[10]` | Standard case |
+/// | `[5, 5, 5, 5, 5]` | `[5, 5, 5, 5, 5]` | `Optional[5]` | Duplicates occupy separate positions |
+/// | `[-10, -2, -50, -1, -5]` | `[-1, -2, -5, -10, -50]` | `Optional[-10]` | Negative numbers |
+/// | `[12, 45, 7]` | `[45, 12, 7]` | `Optional.empty()` | Fewer than 4 elements |
+/// | `[]` or `null` | — | `Optional.empty()` | Empty or null input |
+///
+/// **Important:** Avoid returning `-1` as an error code
+/// because `-1` could be a valid fourth-largest number.
+/// Use `Optional.empty()` when fewer than four elements exist.
+///
+/// ---
 
-/**
- * Find the fourth-largest number in an ArrayList
- */
 public class Practice {
     public static Optional<Integer> findFourthLargest(List<Integer> numbers) {
         // TODO: Practice it here
